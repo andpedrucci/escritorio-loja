@@ -4,6 +4,6 @@
   "description": "Produtos da DataMiind para o Claude",
   "owner": { "name": "DataMiind" },
   "plugins": [
-    { "name": "escritorio", "description": "Escritório virtual 3D com sua equipe de agentes de IA.", "source": "./plugin", "version": "1.0.0" }
+    { "name": "escritorio", "description": "Escritório virtual 3D com sua equipe de agentes de IA.", "source": "./plugin", "version": "1.0.1" }
   ]
 }
