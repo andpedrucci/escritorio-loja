@@ -2,7 +2,7 @@
 
 Porta de entrada do Escritório virtual da DataMiind para o Claude Code. Precisa da chave recebida na compra: https://www.datamiind.com.br/escritorio
 
-Requisitos: Windows e Claude Code. O resto o comando prepara sozinho na primeira vez.
+Requisitos: Windows ou Mac, e Claude Code. O resto o comando prepara sozinho na primeira vez.
 
 No Claude Code, um comando por vez:
 

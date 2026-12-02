@@ -35,6 +35,12 @@ function maquina() {
   if (process.platform === 'win32') {
     const r = spawnSync('reg', ['query', 'HKLM\\SOFTWARE\\Microsoft\\Cryptography', '/v', 'MachineGuid'], { encoding: 'utf8', windowsHide: true });
     id = /MachineGuid\s+REG_SZ\s+(\S+)/.exec(r.stdout || '')?.[1] || '';
+  } else if (process.platform === 'darwin') {
+    // O nome do Mac muda conforme a rede; o UUID do hardware não.
+    const r = spawnSync('ioreg', ['-rd1', '-c', 'IOPlatformExpertDevice'], { encoding: 'utf8' });
+    id = /"IOPlatformUUID"\s*=\s*"([^"]+)"/.exec(r.stdout || '')?.[1] || '';
+  } else {
+    try { id = fs.readFileSync('/etc/machine-id', 'utf8').trim(); } catch {}
   }
   return crypto.createHash('sha256').update(id || `${os.hostname()}|${os.userInfo().username}`).digest('hex');
 }
