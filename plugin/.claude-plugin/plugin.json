@@ -1,6 +1,6 @@
 {
   "name": "escritorio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Escritório virtual 3D: sua equipe de agentes de IA. Precisa da chave recebida na compra.",
   "author": { "name": "DataMiind" },
   "commands": ["./commands/escritorio.md"]
